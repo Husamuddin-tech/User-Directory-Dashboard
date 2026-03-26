@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  /* Colors from Slate & Solace Design System */
+  --color-background: #faf7f5;
+  --color-surface: #ffffff;
+  --color-surface-container: #f1ece6;
+  --color-surface-container-high: #e8e0d7;
+  
+  --color-on-background: #3b312a;
+  --color-on-surface: #3b312a;
+  --color-on-surface-variant: #6a5d54;
+  
+  --color-primary: #8c6a50;
+  --color-primary-dim: #75563e;
+  --color-on-primary: #ffffff;
+  
+  --color-secondary-container: #e8dccb;
+  --color-on-secondary-container: #534538;
+  
+  --color-outline-variant: rgba(140, 106, 80, 0.15);
+  --color-border: #e2dbd4;
+
+  --shadow-ambient: 0px 4px 20px rgba(42, 52, 57, 0.04), 0px 12px 40px rgba(42, 52, 57, 0.08);
+
+  /* Fonts */
+  --font-headline: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+  color: var(--color-on-surface);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
